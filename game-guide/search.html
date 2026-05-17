@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>搜索攻略 · 攻略站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">攻略站</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="sr-only">打开菜单</span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="主导航">
+          <ul class="nav-links">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="games.html">游戏库</a></li>
+            <li><a href="category.html?cat=新手入门">新手攻略</a></li>
+            <li><a href="search.html?type=进阶">进阶攻略</a></li>
+            <li><a href="search.html?type=热门">热门攻略</a></li>
+            <li><a href="category.html">攻略分类</a></li>
+          </ul>
+          <div class="nav-actions">
+            <label class="header-search">
+              <span class="sr-only">搜索</span>
+              <input type="search" placeholder="搜索游戏或攻略…" autocomplete="off" />
+            </label>
+            <div class="nav-buttons">
+              <button type="button" class="btn btn-ghost">登录</button>
+              <button type="button" class="btn btn-primary">投稿</button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="search-page">
+      <div class="container">
+        <header class="search-hero">
+          <h1 class="search-title">搜索攻略</h1>
+          <p class="search-subtitle">搜索游戏名称、攻略标题、分类或关键词。</p>
+        </header>
+
+        <section class="search-panel" aria-label="搜索">
+          <div class="search-bar">
+            <input
+              type="search"
+              id="search-page-query"
+              class="search-page-input"
+              placeholder="输入游戏名或攻略关键词"
+              autocomplete="off"
+            />
+            <button type="button" class="btn btn-primary search-page-btn" id="search-page-submit">搜索</button>
+          </div>
+        </section>
+
+        <section class="search-toolbar" aria-label="筛选结果类型">
+          <div class="games-type-chips search-type-chips" id="search-type-chips" role="group"></div>
+        </section>
+
+        <p class="search-count" id="search-result-count" aria-live="polite"></p>
+
+        <div class="search-empty" id="search-empty" hidden>
+          <p class="search-empty-text">没有找到相关攻略</p>
+        </div>
+
+        <ul class="search-list" id="search-result-list"></ul>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <span class="brand-text">攻略站</span>
+          <p class="footer-tagline">专注生存沙盒与开放世界攻略</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">关于我们</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">团队介绍</a></li>
+            <li><a href="category.html">内容规范</a></li>
+            <li><a href="search.html">合作洽谈</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">联系方式</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@example.com">contact@example.com</a></li>
+            <li><a href="mailto:contact@example.com">官方微博 / 公众号（占位）</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">友情链接</h3>
+          <ul class="footer-links">
+            <li><a href="games.html">链接占位 A</a></li>
+            <li><a href="search.html">链接占位 B</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col--wide">
+          <h3 class="footer-heading">免责声明</h3>
+          <p class="footer-disclaimer">
+            本站攻略仅供学习交流，游戏内容与商标归各权利人所有。用户投稿观点不代表本站立场。
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© 2026 攻略站 · 保留所有权利</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="dont-starve-guides.js"></script>
+    <script src="site-data.js"></script>
+    <script src="search.js"></script>
+  </body>
+</html>
